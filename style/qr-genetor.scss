@@ -9,7 +9,10 @@
 
 /* Header */
 .header {
-    margin-bottom: 22px;
+    padding-bottom: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .brand {
@@ -42,6 +45,34 @@
     svg {
         width: 25px;
         height: 25px;
+    }
+}
+
+.setting-icon {
+    width: 24px;
+    height: 24px;
+
+    svg {
+        width: 24px;
+        height: 24px;
+        position: absolute;
+        transition: opacity 0.3s ease;
+
+        &.outline {
+            opacity: 1;
+        }
+
+        &.fill {
+            opacity: 0;
+        }
+    }
+
+    &:hover svg.outline {
+        opacity: 0;
+    }
+    
+    &:hover svg.fill {
+        opacity: 1;
     }
 }
 
@@ -136,7 +167,8 @@
         }
     }
 
-    .icon {
+    .icon,
+    .icon svg {
         width: 16px;
         height: 16px;
     }

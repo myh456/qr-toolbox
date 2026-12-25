@@ -10,6 +10,10 @@
           <h2>二维码工具箱</h2>
         </div>
       </div>
+      <div class="setting-icon">
+        <FuncSetting class="outline" />
+        <FuncSettingFill class="fill" />
+      </div>
     </header>
 
     <!-- Input -->
@@ -70,6 +74,8 @@ import FuncGenerate from "@/assets/svg/func-generate.svg";
 import FuncCopy from "@/assets/svg/func-copy.svg";
 import FuncScan from "@/assets/svg/func-scan.svg";
 import FuncDownload from "@/assets/svg/func-download.svg";
+import FuncSetting from "@/assets/svg/func-setting.svg";
+import FuncSettingFill from "@/assets/svg/func-setting-fill.svg";
 
 defineOptions({
   name: "QRGenerator",
