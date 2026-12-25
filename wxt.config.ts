@@ -1,7 +1,12 @@
 import { defineConfig } from 'wxt';
+import svgLoader from 'vite-svg-loader';
 
-// See https://wxt.dev/api/reference/wxt/interfaces/inlineconfig.html
 export default defineConfig({
+  vite: () => ({
+    plugins: [
+      svgLoader(),
+    ],
+  }),
   modules: ['@wxt-dev/module-vue'],
   manifest: {
     name: '二维码工具箱',

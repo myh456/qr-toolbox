@@ -1,0 +1,201 @@
+.app {
+    width: 320px;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #ffffff;
+    color: #1e293b;
+    font-family: Inter, "Segoe UI", sans-serif;
+}
+
+/* Header */
+.header {
+    margin-bottom: 22px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    h2 {
+        margin: 0;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -0.4px;
+    }
+
+    p {
+        margin: 4px 0 0;
+        font-size: 11px;
+        color: #94a3b8;
+    }
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: #eff6ff;
+
+    svg {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+/* Input */
+.input-section label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.input-wrapper {
+    position: relative;
+
+    input {
+        width: 100%;
+        height: 40px;
+        padding: 0 36px 0 12px;
+        box-sizing: border-box;
+        border: 1px solid #e2e8f0;
+        border-radius: 9px;
+        outline: none;
+        font-size: 13px;
+        color: #334155;
+        background: #f8fafc;
+        transition: all 0.2s;
+
+        &:focus {
+            border-color: #60a5fa;
+            background: #fff;
+            box-shadow: 0 0 0 3px #dbeafe;
+        }
+
+        &::placeholder {
+            color: #a0aec0;
+        }
+    }
+}
+
+.clear-btn {
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: #94a3b8;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+/* Actions */
+.operate {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+    margin: 14px 0;
+}
+
+.action {
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #fff;
+    color: #475569;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+
+    &:hover {
+        background: #eff6ff;
+        border-color: #bfdbfe;
+        color: #2563eb;
+    }
+
+    &:active {
+        transform: scale(0.96);
+    }
+
+    &.primary {
+        color: white;
+        border-color: #2563eb;
+        background: #2563eb;
+
+        &:hover {
+            background: #1d4ed8;
+        }
+    }
+
+    .icon {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* QR Preview */
+.qr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.qr-frame {
+    width: 220px;
+    height: 220px;
+    display: grid;
+    place-items: center;
+    background: white;
+    border: 1px solid #f1f5f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+
+    img {
+        width: 200px;
+        height: 200px;
+        object-fit: contain;
+    }
+}
+
+.qr-placeholder {
+    text-align: center;
+    color: #cbd5e1;
+
+    span {
+        font-size: 48px;
+    }
+
+    p {
+        margin: 5px 0 0;
+        font-size: 11px;
+    }
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 14px;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #22c55e;
+}

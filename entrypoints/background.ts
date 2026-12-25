@@ -19,7 +19,7 @@ export default defineBackground(() => {
             currentWindow: true,
         });
 
-        if (!tab.id || !tab.windowId) {
+        if (!tab || !tab.id || !tab.windowId) {
             throw new Error('无法获取当前标签页');
         }
 
